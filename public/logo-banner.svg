@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <rect width="1000" height="1000" fill="#1F1F3D"/>
+  <rect x="290" y="110" width="340" height="340" rx="60" fill="#E63E8F"/>
+  <circle cx="610" cy="430" r="100" fill="#00B4C5"/>
+  <text x="500" y="800" text-anchor="middle" font-family="Montserrat, Arial, Helvetica, sans-serif" font-weight="700" font-size="80" fill="#FFFFFF">AI with Asif</text>
+  <text x="500" y="890" text-anchor="middle" font-family="Montserrat, Arial, Helvetica, sans-serif" font-weight="400" font-size="40" fill="#FFFFFF">asifurrahmanhridoy.com</text>
+</svg>
